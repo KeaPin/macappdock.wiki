@@ -80,4 +80,6 @@ MacAppDock是一个Mac应用与实用工具的一站式发现与下载平台！�
 
 探索更多精彩内容，提升您的Mac使用体验，从MacAppDock开始！
 
+https://www.macappdock.com
+
 © 2025 MacAppDock. 保留所有权利。
